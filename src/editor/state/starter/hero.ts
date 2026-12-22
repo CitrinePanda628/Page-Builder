@@ -51,7 +51,7 @@ export const HERO: Blueprint = section(
               backgroundColor: GREENS.main,
               color: COLORS.white,
             }),
-            link('See CV', '/Fayz_Muhammad_CV.pdf', {
+            link('See CV', '/M_FM_Resume.pdf', {
               ...BUTTON,
               color: GREENS.deep,
               backgroundColor: COLORS.white,
